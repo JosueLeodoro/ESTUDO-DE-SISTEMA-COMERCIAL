@@ -24,7 +24,7 @@ desafio-saneamento-analytics/
 │   └── 03_recuperacao_receita_payback.py  ← Plano de Recuperação
 │
 ├── 03_powerbi/                    ← Guia e especificação do dashboard
-│   └── GUIA_POWERBI.md              ← DAX, Power Query, layout completo
+│   └── dashboard             ← DAX, Power Query, layout completo
 │
 ├── 04_sql/                        ← Queries SQL documentadas
 │   └── queries_analise.sql           ← 10 queries de negócio
